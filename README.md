@@ -91,9 +91,9 @@ Personal API keys and access tokens have been removed from the public GitHub rep
 
 ## Project contributors
 
-| Name | PRN | Division |
-|---|---|---|
-| Shravni Kale | 202301070108 | T2 |
-| Divya Thawkar | 202301070082 | T4 |
+| Name | 
+|---|
+| Shravni Kale | 
 
-**MIT Academy of Engineering** — Internal Assessment Project
+
+**MIT Academy of Engineering** 
