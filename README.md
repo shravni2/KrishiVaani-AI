@@ -1,6 +1,6 @@
 # KrishiVaani AI — Voice-first multilingual agricultural assistant
 
-A compact college IA application implementing a source-grounded, multilingual extractive retrieval pipeline, a voice-enabled mobile-friendly web interface, live data adapters, and an optional WhatsApp Cloud API channel. No local model weights, Node.js, vector database or Docker required to run locally.
+A compact application implementing a source-grounded, multilingual extractive retrieval pipeline, a voice-enabled mobile-friendly web interface, live data adapters, and an optional WhatsApp Cloud API channel. No local model weights, Node.js, vector database or Docker required to run locally.
 
 ## Windows / S: drive quick start
 
